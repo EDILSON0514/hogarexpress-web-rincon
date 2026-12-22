@@ -1,0 +1,35 @@
+# Credenciales y variables de entorno
+.env
+.env.*
+!.env.example
+
+# Configuración privada
+config.local.php
+*.local.php
+
+# Dependencias
+/vendor/
+/node_modules/
+
+# Archivos temporales
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Configuración del editor
+.vscode/
+.idea/
+
+# Copias de seguridad
+/backups/
+/respaldos/
+
+# Bases de datos locales y exportaciones
+*.sql
+*.sqlite
+*.sqlite3

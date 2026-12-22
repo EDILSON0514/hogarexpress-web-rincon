@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio - HogarExpress</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <style>
+        :root {
+            --primary-color: #4a6fa5; /* Azul suave */
+            --secondary-color: #ff7e5f; /* Coral */
+            --light-color: #f8f9fa;
+            --dark-color: #343a40;
+            --accent-color: #6bbd99; /* Verde menta */
+        }
+        
+        .navbar {
+            background-color: var(--primary-color) !important;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .navbar-brand {
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            font-size: 1.5rem;
+        }
+        
+        .navbar-brand img {
+            height: 40px;
+            margin-right: 10px;
+        }
+        
+        .nav-link {
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+        
+        .nav-link:hover {
+            color: var(--secondary-color) !important;
+        }
+        
+        .nav-link.active {
+            color: var(--secondary-color) !important;
+            font-weight: 600;
+        }
+        
+        .hero-section {
+            background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+            padding: 6rem 0 4rem;
+            color: white;
+            margin-bottom: 3rem;
+        }
+        
+        .btn-primary {
+            background-color: var(--secondary-color);
+            border-color: var(--secondary-color);
+        }
+        
+        .btn-primary:hover {
+            background-color: #e06b4d;
+            border-color: #e06b4d;
+        }
+        
+        .feature-icon {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+        
+        .card {
+            border: none;
+            border-radius: 10px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            height: 100%;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        
+        .card-title {
+            color: var(--primary-color);
+        }
+        
+        .welcome-section {
+            padding: 4rem 0;
+        }
+        
+        .welcome-image {
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .product-icon {
+            margin-right: 8px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="Inicio.html">
+                <img src="https://via.placeholder.com/150x50?text=HogarExpress" alt="Logo HogarExpress" class="img-fluid">
+                HogarExpress
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="Creacion_Usuario.html">Creación Usuarios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Articulos.php">Gestión de Artículos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Acerca.html">Acerca de</a>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="login.html">Salir</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-section text-center">
+        <div class="container">
+            <h1 class="display-4 fw-bold mb-4">Bienvenido a HogarExpress</h1>
+            <p class="lead mb-5">Todo lo que necesitas para tu hogar en un solo lugar</p>
+            <div class="d-flex justify-content-center gap-3">
+                <a href="Articulos.php" class="btn btn-primary btn-lg px-5">
+                    <i class="bi bi-plus-circle product-icon"></i>Agregar Productos
+                </a>
+                <a href="Creacion_Usuario.html" class="btn btn-outline-light btn-lg px-4">Registrarse</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Welcome Section -->
+    <section class="welcome-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <img src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Tienda HogarExpress" class="img-fluid welcome-image">
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="mb-4">Tu tienda de confianza</h2>
+                    <p class="lead">En HogarExpress nos preocupamos por hacer tu vida más fácil con productos de calidad para tu hogar.</p>
+                    <p>Desde artículos de limpieza hasta decoración, tenemos todo lo que necesitas para mantener tu hogar impecable y acogedor. Nuestro compromiso es ofrecerte los mejores productos a precios accesibles.</p>
+                    <a href="Acerca.html" class="btn btn-primary mt-3">Conoce más sobre nosotros</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col">
+                    <h2 class="mb-3">¿Por qué elegir HogarExpress?</h2>
+                    <p class="lead text-muted">Descubre lo que nos hace diferentes</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm p-4">
+                        <div class="text-center">
+                            <i class="bi bi-check-circle feature-icon"></i>
+                            <h4 class="card-title">Calidad garantizada</h4>
+                        </div>
+                        <div class="card-body text-center">
+                            <p class="card-text">Todos nuestros productos pasan por rigurosos controles de calidad para asegurar tu satisfacción.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm p-4">
+                        <div class="text-center">
+                            <i class="bi bi-tag feature-icon"></i>
+                            <h4 class="card-title">Los mejores precios</h4>
+                        </div>
+                        <div class="card-body text-center">
+                            <p class="card-text">Trabajamos directamente con fabricantes para ofrecerte precios imbatibles.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm p-4">
+                        <div class="text-center">
+                            <i class="bi bi-truck feature-icon"></i>
+                            <h4 class="card-title">Entrega rápida</h4>
+                        </div>
+                        <div class="card-body text-center">
+                            <p class="card-text">Recibe tus productos en 24-48 horas con nuestro servicio de entrega express.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action (sin botón) -->
+    <section class="py-5 text-white" style="background-color: var(--accent-color);">
+        <div class="container text-center">
+            <h2 class="mb-4">¿Listo para mejorar tu hogar?</h2>
+            <p class="lead mb-0">Descubre nuestra amplia gama de productos para todas las necesidades de tu hogar.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-white py-4" style="background-color: var(--dark-color);">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 mb-3 mb-md-0">
+                    <h5 class="mb-3">HogarExpress</h5>
+                    <p>Tu tienda de confianza para todos los productos básicos del hogar.</p>
+                </div>
+                <div class="col-md-3 mb-3 mb-md-0">
+                    <h5 class="mb-3">Enlaces</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="Inicio.html" class="text-white text-decoration-none">Inicio</a></li>
+                        <li class="mb-2"><a href="Articulos.php" class="text-white text-decoration-none">Productos</a></li>
+                        <li class="mb-2"><a href="Acerca.html" class="text-white text-decoration-none">Acerca de</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5 class="mb-3">Contacto</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="bi bi-telephone me-2"></i> (123) 456-7890</li>
+                        <li class="mb-2"><i class="bi bi-envelope me-2"></i> info@hogarexpress.com</li>
+                        <li><i class="bi bi-geo-alt me-2"></i> Av. Principal 123, Ciudad</li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <p class="mb-0">© 2024 HogarExpress. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
