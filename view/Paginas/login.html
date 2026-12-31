@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
@@ -36,21 +36,21 @@
         <div class="card shadow-lg p-4" style="width: 100%; max-width: 400px;">
             <div class="card-body">
                 <h3 class="card-title text-center mb-4">
-                    <i class="bi bi-box-seam login-icon"></i>Iniciar Sesión
+                    <i class="bi bi-box-seam login-icon"></i>Iniciar Sesi�n
                 </h3>
                 <div id="errorMsg" class="alert alert-danger d-none py-2" role="alert"></div>
                 <form id="formLogin" action="/proyecto/controlador/controlador_usuarios/controlador_usuarios.php" method="POST" class="buscar">
                     <div class="mb-3">
                         <label for="email" class="form-label">
-                            <i class="bi bi-envelope login-icon"></i>Correo Electrónico
+                            <i class="bi bi-envelope login-icon"></i>Correo Electr�nico
                         </label>
                         <input type="email" class="form-control" id="email" name="correo" placeholder="Ingresa tu correo" required>
                     </div>
                     <div class="mb-3">
                         <label for="password" class="form-label">
-                            <i class="bi bi-lock login-icon"></i>Contraseña
+                            <i class="bi bi-lock login-icon"></i>Contrase�a
                         </label>
-                        <input type="password" class="form-control" id="password" name="password" placeholder="Ingresa tu contraseña" required>
+                        <input type="password" class="form-control" id="password" name="password" placeholder="Ingresa tu contrase�a" required>
                     </div>
                     <div class="form-check mb-4">
                         <input type="checkbox" class="form-check-input" id="remember" name="remember">
@@ -58,7 +58,7 @@
                     </div>
                     <div class="d-grid">
                         <button type="submit" id="btnLogin" class="btn btn-login btn-lg" name="buscar">
-                            <i class="bi bi-box-arrow-in-right"></i> Iniciar Sesión
+                            <i class="bi bi-box-arrow-in-right"></i> Iniciar Sesi�n
                         </button>
                     </div>
                 </form>
@@ -94,13 +94,13 @@
                 const data = await res.json().catch(() => ({}));
 
                 if (!res.ok || !data.ok) {
-                    errorMsg.textContent = data.error || 'No se pudo iniciar sesión';
+                    errorMsg.textContent = data.error || 'No se pudo iniciar sesi�n';
                     errorMsg.classList.remove('d-none');
                     return;
                 }
                 window.location.href = '/proyecto/view/Paginas/Articulos.php';
             } catch {
-                errorMsg.textContent = 'Error de conexión con el servidor';
+                errorMsg.textContent = 'Error de conexi�n con el servidor';
                 errorMsg.classList.remove('d-none');
             } finally {
                 btnLogin.disabled = false;

@@ -1,14 +1,14 @@
-<?php
+﻿<?php
 // ==========================================
-// HOGAREXPRESS - CREACIÓN DE USUARIOS
+// HOGAREXPRESS - CREACI�N DE USUARIOS
 // ==========================================
 
 require_once __DIR__ . '/../../modelo/auth.php';
 
-// Verificar que exista una sesión.
+// Verificar que exista una sesi�n.
 exigir_sesion_pagina();
 
-// Permitir únicamente administradores.
+// Permitir �nicamente administradores.
 if (!es_admin()) {
     http_response_code(403);
     exit('Acceso denegado. Solo los administradores pueden crear usuarios.');
@@ -34,7 +34,7 @@ $nombreAdministrador = htmlspecialchars(
     <meta name="viewport"
           content="width=device-width, initial-scale=1.0">
 
-    <title>Administración de Usuarios - HogarExpress</title>
+    <title>Administraci�n de Usuarios - HogarExpress</title>
 
     <!-- BOOTSTRAP -->
 
@@ -65,7 +65,7 @@ $nombreAdministrador = htmlspecialchars(
             font-family: Arial, sans-serif;
         }
 
-        /* BARRA DE NAVEGACIÓN */
+        /* BARRA DE NAVEGACI�N */
 
         .navbar {
             background-color: var(--primary-color) !important;
@@ -97,7 +97,7 @@ $nombreAdministrador = htmlspecialchars(
             opacity: 0.92;
         }
 
-        /* ENLACES DEL MENÚ */
+        /* ENLACES DEL MEN� */
 
         .nav-link {
             font-weight: 500;
@@ -171,7 +171,7 @@ $nombreAdministrador = htmlspecialchars(
 <body>
 
 <!-- ========================================== -->
-<!-- BARRA DE NAVEGACIÓN -->
+<!-- BARRA DE NAVEGACI�N -->
 <!-- ========================================== -->
 
 <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
@@ -230,7 +230,7 @@ $nombreAdministrador = htmlspecialchars(
 
         </a>
 
-        <!-- BOTÓN MENÚ MÓVIL -->
+        <!-- BOT�N MEN� M�VIL -->
 
         <button
             class="navbar-toggler"
@@ -239,7 +239,7 @@ $nombreAdministrador = htmlspecialchars(
             data-bs-target="#navbarNav"
             aria-controls="navbarNav"
             aria-expanded="false"
-            aria-label="Mostrar menú">
+            aria-label="Mostrar men�">
 
             <span class="navbar-toggler-icon"></span>
 
@@ -256,7 +256,7 @@ $nombreAdministrador = htmlspecialchars(
                     <a class="nav-link" href="Articulos.php">
 
                         <i class="bi bi-box-seam"></i>
-                        Gestión de Artículos
+                        Gesti�n de Art�culos
 
                     </a>
 
@@ -313,7 +313,7 @@ $nombreAdministrador = htmlspecialchars(
 
 
 <!-- ========================================== -->
-<!-- SECCIÓN PRINCIPAL -->
+<!-- SECCI�N PRINCIPAL -->
 <!-- ========================================== -->
 
 <main class="container mt-5 mb-5">
@@ -402,7 +402,7 @@ $nombreAdministrador = htmlspecialchars(
                                 class="form-label">
 
                                 <i class="bi bi-envelope"></i>
-                                Correo electrónico
+                                Correo electr�nico
 
                             </label>
 
@@ -411,13 +411,13 @@ $nombreAdministrador = htmlspecialchars(
                                 class="form-control"
                                 id="correo"
                                 name="correo"
-                                placeholder="Introduce el correo electrónico"
+                                placeholder="Introduce el correo electr�nico"
                                 maxlength="254"
                                 required>
 
                         </div>
 
-                        <!-- CONTRASEÑA -->
+                        <!-- CONTRASE�A -->
 
                         <div class="mb-3">
 
@@ -426,7 +426,7 @@ $nombreAdministrador = htmlspecialchars(
                                 class="form-label">
 
                                 <i class="bi bi-lock"></i>
-                                Contraseña
+                                Contrase�a
 
                             </label>
 
@@ -435,14 +435,14 @@ $nombreAdministrador = htmlspecialchars(
                                 class="form-control"
                                 id="password"
                                 name="password"
-                                placeholder="Introduce una contraseña segura"
+                                placeholder="Introduce una contrase�a segura"
                                 minlength="8"
                                 autocomplete="new-password"
                                 required>
 
                             <div class="form-text">
 
-                                La contraseña debe tener
+                                La contrase�a debe tener
                                 al menos 8 caracteres.
 
                             </div>
@@ -457,16 +457,16 @@ $nombreAdministrador = htmlspecialchars(
 
                             <strong>Importante:</strong>
 
-                            El nuevo usuario será registrado
-                            automáticamente con el perfil
+                            El nuevo usuario ser� registrado
+                            autom�ticamente con el perfil
                             de operador.
 
-                            No tendrá acceso a las funciones
+                            No tendr� acceso a las funciones
                             administrativas.
 
                         </div>
 
-                        <!-- BOTÓN REGISTRAR -->
+                        <!-- BOT�N REGISTRAR -->
 
                         <div class="d-grid gap-2">
 
@@ -498,7 +498,7 @@ $nombreAdministrador = htmlspecialchars(
 
                             <i class="bi bi-arrow-left me-1"></i>
 
-                            Volver a Gestión de Artículos
+                            Volver a Gesti�n de Art�culos
 
                         </a>
 
