@@ -1,8 +1,4 @@
-﻿<?php
-require_once __DIR__ . '/../../modelo/auth.php';
-
-exigir_sesion_pagina('/proyecto/view/Paginas/login.php');
-?>
+﻿
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -127,7 +123,7 @@ exigir_sesion_pagina('/proyecto/view/Paginas/login.php');
     <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
         <div class="container">
 
-            <a class="navbar-brand" href="Articulos.php">
+            <a class="navbar-brand" href="Articulos.html">
                 <span>
                     Hogar<span class="brand-light">Express</span>
                 </span>
@@ -147,22 +143,22 @@ exigir_sesion_pagina('/proyecto/view/Paginas/login.php');
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto">
 
-                    <?php if (es_admin()): ?>
+                    
                         <li class="nav-item">
-                            <a class="nav-link" href="Creacion_Usuario.php">
+                            <a class="nav-link" href="Creacion_Usuario.html">
                                 Creaci�n Usuarios
                             </a>
                         </li>
-                    <?php endif; ?>
+                    
 
                     <li class="nav-item">
-                        <a class="nav-link" href="Articulos.php">
+                        <a class="nav-link" href="Articulos.html">
                             Gesti�n de Art�culos
                         </a>
                     </li>
 
                     <li class="nav-item">
-                        <a class="nav-link active" href="Acerca.php">
+                        <a class="nav-link active" href="Acerca.html">
                             Acerca de
                         </a>
                     </li>
@@ -170,7 +166,7 @@ exigir_sesion_pagina('/proyecto/view/Paginas/login.php');
                     <li class="nav-item">
                         <a
                             class="nav-link"
-                            href="/proyecto/controlador/controlador_usuarios/logout.php">
+                            href="#">
                             Salir
                         </a>
                     </li>
@@ -234,7 +230,7 @@ exigir_sesion_pagina('/proyecto/view/Paginas/login.php');
 
                     <div class="d-flex gap-3 mt-4">
                         <a
-                            href="Articulos.php"
+                            href="Articulos.html"
                             class="btn btn-primary btn-lg px-4">
                             Nuestros productos
                         </a>
@@ -362,7 +358,7 @@ exigir_sesion_pagina('/proyecto/view/Paginas/login.php');
                     <ul class="list-unstyled">
                         <li class="mb-2">
                             <a
-                                href="Articulos.php"
+                                href="Articulos.html"
                                 class="text-white text-decoration-none">
                                 Gesti�n de Art�culos
                             </a>
@@ -370,7 +366,7 @@ exigir_sesion_pagina('/proyecto/view/Paginas/login.php');
 
                         <li class="mb-2">
                             <a
-                                href="Acerca.php"
+                                href="Acerca.html"
                                 class="text-white text-decoration-none">
                                 Acerca de
                             </a>
