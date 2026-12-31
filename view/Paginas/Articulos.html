@@ -113,17 +113,16 @@
 
                         <form action="../../controlador/controlador_articulo/controlador_articulo.php" method="POST" id="articuloForm">
                             <input type="hidden" name="id_articulo" id="id_articulo" value="">
-                            <div class="mb-3">
-                                <label for="codigo" class="form-label">Código del Artículo</label>
-                                <input type="text" placeholder="Ingrese el código del artículo (o el ID de la tabla)" class="form-control" name="codigo" id="codigo" value="">
+                            <div CODIGO" CODIGO del Artículo</label>
+                                <input type="text" placeholder="Ingrese el CODIGO del artículo (o el ID de la tabla)" CODIGO" id="CODIGO" value="">
                             </div>
                             <div class="mb-3">
                                 <label for="nombre" class="form-label">Nombre</label>
                                 <input type="text" placeholder="Ingrese el nombre del artículo" class="form-control" name="nombre" id="nombre" value="">
                             </div>
                             <div class="mb-3">
-                                <label for="descripcion" class="form-label">Descripción</label>
-                                <textarea class="form-control" name="descripcion" id="descripcion" rows="3" placeholder="Ingrese la descripción del artículo"></textarea>
+                                <label for="DESCRIPCION" class="form-label">DESCRIPCION</label>
+                                <textarea class="form-control" name="DESCRIPCION" id="DESCRIPCION" rows="3" placeholder="Ingrese la DESCRIPCION del artículo"></textarea>
                             </div>
                             <div class="mb-3">
                                 <label for="stock" class="form-label">Stock</label>
@@ -157,9 +156,9 @@
                     <tr>
                         <th class="text-center" style="width: 38px;"></th>
                         <th>ID</th>
-                        <th>C�"DIGO</th>
+                        <th>CODIGO</th>
                         <th>NOMBRE</th>
-                        <th>DESCRIPCI�"N</th>
+                        <th>DESCRIPCION</th>
                         <th>STOCK</th>
                         <th>PRECIO</th>
                     </tr>
@@ -260,9 +259,9 @@
                 columns: [
                     { data: null, orderable: false, searchable: false, className: 'text-center', render: (d, t, r) => `<input type="checkbox" class="form-check-input chk" data-id="${esc(r.id_articulo)}" ${sel.has(String(r.id_articulo)) ? 'checked' : ''}>` },
                     { data: 'id_articulo', render: $.fn.dataTable.render.text() },
-                    { data: 'codigo', render: $.fn.dataTable.render.text() },
+                    { data: 'CODIGO', render: $.fn.dataTable.render.text() },
                     { data: 'nombre', render: $.fn.dataTable.render.text() },
-                    { data: 'descripcion', render: $.fn.dataTable.render.text() },
+                    { data: 'DESCRIPCION', render: $.fn.dataTable.render.text() },
                     { data: 'stock', render: $.fn.dataTable.render.text() },
                     { data: 'precio', render: (d, t, r) => (t === 'sort' || t === 'type') ? (parseFloat(d) || 0) : r.precio_tabla }
                 ]
@@ -275,7 +274,7 @@
                 const id = String(d.id_articulo);
                 const stock = parseInt(d.stock, 10) || 0;
                 if (this.checked) {
-                    sel.set(id, { id, codigo: d.codigo ?? '', nombre: d.nombre ?? '', stock, precio: parseFloat(d.precio) || 0, cant: stock > 0 ? 1 : 0 });
+                    sel.set(id, { id, CODIGO: d.CODIGO ?? '', nombre: d.nombre ?? '', stock, precio: parseFloat(d.precio) || 0, cant: stock > 0 ? 1 : 0 });
                 } else {
                     sel.delete(id);
                 }
@@ -288,7 +287,7 @@
                 if (!d) return;
                 $('#articulosTable tbody tr').removeClass('selected');
                 $(this).addClass('selected');
-                ['id_articulo', 'codigo', 'nombre', 'descripcion', 'stock', 'precio'].forEach(k => document.getElementById(k).value = d[k] ?? '');
+                ['id_artiCODIGO', 'nombre', 'DESCRIPCION', 'stock', 'precio'].forEach(k => document.getElementById(k).value = d[k] ?? '');
                 document.getElementById('infoCargadoTexto').textContent = d.id_articulo;
                 document.getElementById('infoCargado').classList.remove('d-none');
                 document.getElementById('articuloForm').scrollIntoView({ behavior: 'smooth', block: 'center' });
@@ -334,7 +333,7 @@
             }
             box.innerHTML = [...sel.values()].map(i => `
                 <div class="pedido-row d-flex flex-wrap align-items-center justify-content-between gap-2 bg-white border rounded px-2 py-1 mb-1">
-                    <span><strong>${esc(i.codigo)}</strong> �?" ${esc(i.nombre)} <small class="text-muted">(stock: ${i.stock})</small></span>
+                    <span><strong>${esCODIGO)}</strong> �?" ${esc(i.nombre)} <small class="text-muted">(stock: ${i.stock})</small></span>
                     <span class="d-flex align-items-center gap-2">
                         ${i.stock > 0 ? `<input type="number" min="1" max="${i.stock}" value="${i.cant}" data-id="${esc(i.id)}" class="form-control form-control-sm text-center cant-item" style="width:72px">` : '<span class="badge bg-danger">Sin stock</span>'}
                         <strong class="sub" style="min-width:78px;text-align:right">${money(i.cant * i.precio)}</strong>
@@ -360,7 +359,7 @@
         function imprimirTicketHtml({ numeroOrden, fechaHora, cliente, doc, items, unidades, total }) {
             const filas = items.map(i => `
                 <tr>
-                    <td>${esc(i.codigo)}</td>
+                    <td>${esCODIGO)}</td>
                     <td>${esc(i.nombre)}</td>
                     <td class="text-center">${i.cantidad}</td>
                     <td class="text-end">${money(i.precio_unitario)}</td>
@@ -378,7 +377,7 @@
                         <div class="col-5 text-end"><strong>Identificación:</strong> ${esc(doc)}</div>
                     </div>
                     <table class="table table-sm table-bordered">
-                        <thead><tr><th>Código</th><th>Artículo</th><th class="text-center">Cant.</th><th class="text-end">P. Unit.</th><th class="text-end">Subtotal</th></tr></thead>
+                        <thead><tr><th>CODIGO</th><th>Artículo</th><th class="text-center">Cant.</th><th class="text-end">P. Unit.</th><th class="text-end">Subtotal</th></tr></thead>
                         <tbody>${filas}</tbody>
                     </table>
                     <div class="text-end"><div class="small">Unidades: <strong>${unidades}</strong></div><h6 class="mt-1">Total: ${money(total)}</h6></div>
@@ -415,7 +414,7 @@
                     body: JSON.stringify({
                         cliente_nombre: cli,
                         cliente_identificacion: doc,
-                        items: items.map(i => ({ id: i.id, codigo: i.codigo, cantidad: i.cant }))
+                        items: items.map(i => ({ id: i.id, CODIGO: i.CODIGO, cantidad: i.cant }))
                     })
                 });
                 const raw = await resp.text();
@@ -429,9 +428,7 @@
 
                 let total = 0;
                 const detalle = items.map(i => {
-                    const subtotal = i.cant * i.precio;
-                    total += subtotal;
-                    return { codigo: i.codigo, nombre: i.nombre, cantidad: i.cant, precio_unitario: i.precio, subtotal };
+                    CODIGO: i.CODIGO, nombre: i.nombre, cantidad: i.cant, precio_unitario: i.precio, subtotal };
                 });
 
                 if (items.some(i => i.id === document.getElementById('id_articulo').value)) limpiarFormulario();
@@ -519,10 +516,10 @@
         }
 
         function limpiarFormulario() {
-            ['id_articulo', 'codigo', 'nombre', 'descripcion', 'stock', 'precio'].forEach(k => document.getElementById(k).value = '');
+            ['id_artiCODIGO', 'nombre', 'DESCRIPCION', 'stock', 'precio'].forEach(k => document.getElementById(k).value = '');
             document.getElementById('infoCargado').classList.add('d-none');
             $('#articulosTable tbody tr').removeClass('selected');
-            document.getElementById('codigo').focus();
+            document.getElementById('CODIGO').focus();
         }
     </script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.bundle.min.js"></script>
